@@ -1,12 +1,12 @@
-Morning light arrives slowly across a quiet table.
-Paper remembers the pressure of a careful hand.
-Ink dries darker where the nib rested longest.
-Rain taps the window in an uneven rhythm.
-Patience makes waiting feel like a small craft.
-Warm bread cools beside a chipped blue plate.
-Clocks divide the day into patient, even pieces.
-Steam curls upward from a mug held in both hands.
-Wooden chairs hold the shape of afternoon rest.
-The garden smells sweet after evening watering.
-A folded blanket keeps yesterday's warmth inside.
-Night settles gently over rooftops and quiet streets.
+The kettle hums softly before the room grows bright.
+A wooden chair waits beside the narrow window.
+Outside, sparrows scatter across the damp pavement.
+The old clock ticks with patient, uneven rhythm.
+Someone folds a linen cloth into careful quarters.
+A soft breeze nudges the curtain by the sill.
+A bowl of plums rests near the blue cup.
+The floorboards creak under slow, familiar steps.
+Steam curls upward and vanishes into cool air.
+A cat sleeps curled beneath the woven blanket.
+The hallway smells faintly of cedar and soap.
+Evening will arrive with its own quiet color.

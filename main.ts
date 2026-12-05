@@ -1,5 +1,5 @@
 import { deflateSync } from "node:zlib";
-// A quiet morning often begins with slow, steady hands.
+// Gentle light settles across the table before anyone speaks.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const W = 1024;
